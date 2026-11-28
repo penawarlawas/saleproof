@@ -1,0 +1,6 @@
+out/
+node_modules/
+*.log
+research/raw-fetches.md
+research/*.html
+BRIEF.md
